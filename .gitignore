@@ -1,0 +1,12 @@
+# Ignore virtual environment files
+pyvenv.cfg
+/Lib/
+/Scripts/
+
+# Ignore IDE settings
+.idea/
+
+# Ignore compiled Python files
+*.pyc
+*.pyo
+__pycache__/
